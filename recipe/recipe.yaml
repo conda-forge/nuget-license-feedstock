@@ -1,5 +1,5 @@
 context:
-  version: "4.0.20"
+  version: "4.0.21"
 
 package:
   name: nuget-license
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/sensslen/nuget-license/archive/v${{ version }}.tar.gz
-  sha256: 80a109cc4b3e2336157279abcf3b9a712e26aa22480a5db0ccf4315caba4db43
+  sha256: 8ff9a17f2ea303b70b3d63e3321771df41721d664f307001239d60cbbf40f1c7
 
 build:
   number: 0
